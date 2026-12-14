@@ -39,16 +39,21 @@ export interface PresentConfig {
   theme: 'gold' | 'ice';
 }
 
-export const LIVING_ROOM_IMAGE_SRC = '/assets/aistudio/Screenshot_2026-12-10_222558_0778faf2.png';
+
+const ASSET_BASE = `${import.meta.env.BASE_URL}assets/aistudio/`;
+
+export const LIVING_ROOM_IMAGE_SRC =
+  `${ASSET_BASE}Screenshot_2026-12-10_222558_0778faf2.png`;
 export const LIVING_ROOM_WIDTH = 806;
 export const LIVING_ROOM_HEIGHT = 507;
 
-export const CRYSTAL_GLOBE_IMAGE_SRC = '/assets/aistudio/________1_____________86f5bb7b.jpg';
+export const CRYSTAL_GLOBE_IMAGE_SRC =
+  `${ASSET_BASE}________1_____________86f5bb7b.jpg`;
 export const CRYSTAL_GLOBE_WIDTH = 1526;
 export const CRYSTAL_GLOBE_HEIGHT = 1080;
 
 export const BGM_AUDIO_SRC =
-  '/assets/aistudio/Christmas_Music_by_Infraction___Christmas_Instrumental__No_Copyright_Music____Countdown_128k_b8bb2171.mp3';
+  `${ASSET_BASE}Christmas_Music_by_Infraction___Christmas_Instrumental__No_Copyright_Music____Countdown_128k_b8bb2171.mp3`;
 
 /**
  * Region of the old small snow globe on the mantelpiece to remove cleanly.
