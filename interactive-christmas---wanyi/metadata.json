@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Christmas Living Room",
+  "description": "An interactive Christmas living room scene with responsive stockings, fireplace, presents, and twinkling tree lights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
